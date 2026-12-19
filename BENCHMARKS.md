@@ -4,6 +4,9 @@
 **Measured:** 2026-06-30  
 **Input:** Synthetic CSV generated with `scripts/generate_synthetic_data.py`
 
+> [!NOTE]
+> The generator script cited below (`scripts/generate_synthetic_data.py`) is not included in this repository, so these figures cannot be reproduced from the repo as-is. Treat them as indicative measurements from the author's machine.
+
 ---
 
 ## Execution Time
